@@ -1400,7 +1400,7 @@ svg {
   margin: 5rem -0.5vw 3rem;
   color: transparent;
   font-family: "Barlow Condensed", sans-serif;
-  font-size: clamp(7rem, 20vw, 22rem);
+  font-size: clamp(9.5rem, 28vw, 30rem);
   font-weight: 600;
   letter-spacing: -0.045em;
   line-height: 0.64;

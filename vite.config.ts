@@ -3,11 +3,14 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "node:path";
 
+const repositoryName = process.env.GITHUB_REPOSITORY?.split("/").at(-1);
+const deploymentBase =
+  process.env.GITHUB_ACTIONS === "true" && repositoryName
+    ? `/${repositoryName}/`
+    : "/";
+
 export default defineConfig({
-  base:
-    process.env.GITHUB_ACTIONS === "true"
-      ? "/FOOTPRINTS-BROKERAGE-LLC/"
-      : "/",
+  base: deploymentBase,
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

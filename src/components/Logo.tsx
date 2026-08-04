@@ -16,7 +16,7 @@ export function Logo({
     <m.a
       href="#top"
       className={cn("brand-lockup", className)}
-      aria-label="Footprints Brokerage LLC — back to top"
+      aria-label="Joyners Logistics LLC — back to top"
       whileHover={{ x: 2 }}
       transition={{ type: "spring", stiffness: 420, damping: 28 }}
     >
@@ -24,7 +24,7 @@ export function Logo({
         className="brand-mark"
         viewBox="0 0 58 58"
         role="img"
-        aria-label="Footprints routeprint mark"
+        aria-label="Joyners Logistics route mark"
       >
         <path
           d="M5 5h48v38L38 53H5V5Z"
@@ -55,13 +55,13 @@ export function Logo({
             className="brand-name"
             style={{ color: inverted ? "var(--cream)" : undefined }}
           >
-            FOOTPRINTS
+            JOYNERS
           </span>
           <span
             className="brand-sub"
             style={{ color: inverted ? "var(--cream)" : undefined }}
           >
-            BROKERAGE LLC
+            LOGISTICS LLC
           </span>
         </span>
       )}
