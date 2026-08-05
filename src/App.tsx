@@ -462,7 +462,7 @@ function App() {
             </div>
             <h2 data-reveal>
               Capacity for the load{" "}
-              <span className="orange-text">in front of you.</span>
+              <span className="gold-text">in front of you.</span>
             </h2>
           </div>
 
@@ -565,7 +565,7 @@ function App() {
             </div>
             <h2 data-reveal>
               Where does your next load{" "}
-              <span className="orange-text">need to go?</span>
+              <span className="gold-text">need to go?</span>
             </h2>
           </div>
 
@@ -686,7 +686,7 @@ function App() {
 
       <footer className="site-footer">
         <div className="footer-top">
-          <Logo inverted />
+          <Logo />
           <a href="#top" className="back-top">
             Back to top
             <ArrowRight aria-hidden="true" />

@@ -6,15 +6,28 @@
 }
 
 :root {
-  --ink: #10120f;
-  --ink-soft: #181b17;
-  --cream: #f1ebdd;
-  --paper: #f7f3ea;
-  --orange: #ff5a1f;
-  --lime: #c9f36b;
-  --steel: #89928d;
-  --line-dark: rgba(16, 18, 15, 0.2);
-  --line-light: rgba(241, 235, 221, 0.2);
+  --black: #000000;
+  --gold: #DFB140;
+  --white: #FFFFFF;
+  --gold-deep: #A07016;
+  --gold-highlight: #FCE27F;
+  --gold-metallic: linear-gradient(
+    105deg,
+    var(--gold-deep) 0%,
+    var(--gold) 32%,
+    var(--gold-highlight) 50%,
+    var(--gold) 68%,
+    var(--gold-deep) 100%
+  );
+  --ink: var(--black);
+  --ink-soft: var(--black);
+  --cream: var(--white);
+  --paper: var(--white);
+  --orange: var(--gold);
+  --lime: var(--gold);
+  --steel: var(--gold-deep);
+  --line-dark: rgba(0, 0, 0, 0.2);
+  --line-light: rgba(255, 255, 255, 0.2);
   color: var(--ink);
   background: var(--ink);
   font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
@@ -123,8 +136,8 @@ svg {
   grid-template-columns: minmax(230px, 1fr) auto minmax(180px, 1fr);
   align-items: center;
   padding: 0 2.2vw;
-  border-bottom: 1px solid rgba(241, 235, 221, 0.13);
-  background: rgba(16, 18, 15, 0.87);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(0, 0, 0, 0.87);
   color: var(--cream);
   backdrop-filter: blur(18px);
 }
@@ -133,7 +146,7 @@ svg {
   display: inline-flex;
   width: fit-content;
   align-items: center;
-  gap: 0.68rem;
+  line-height: 0;
   outline: none;
 }
 
@@ -141,31 +154,12 @@ svg {
   box-shadow: 0 0 0 2px var(--orange);
 }
 
-.brand-mark {
-  width: 43px;
-  height: 43px;
+.brand-logo {
+  width: 100px;
+  height: auto;
+  max-height: 66px;
   flex: 0 0 auto;
-}
-
-.brand-type {
-  display: grid;
-  line-height: 0.82;
-}
-
-.brand-name {
-  color: var(--cream);
-  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
-  font-size: 1.46rem;
-  font-weight: 700;
-  letter-spacing: 0.035em;
-}
-
-.brand-sub {
-  margin-top: 0.36rem;
-  color: var(--cream);
-  font-size: 0.49rem;
-  font-weight: 700;
-  letter-spacing: 0.28em;
+  object-fit: contain;
 }
 
 .desktop-nav {
@@ -177,7 +171,7 @@ svg {
 .desktop-nav a {
   position: relative;
   padding: 0.65rem 0;
-  color: rgba(241, 235, 221, 0.72);
+  color: rgba(255, 255, 255, 0.72);
   font-size: 0.66rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -226,8 +220,8 @@ svg {
   padding: 0 3.5vw;
   background-color: var(--ink);
   background-image:
-    linear-gradient(rgba(241, 235, 221, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(241, 235, 221, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
   background-position: center center;
   background-size: 5.4vw 5.4vw;
   color: var(--cream);
@@ -241,7 +235,7 @@ svg {
   left: 46%;
   width: 21vw;
   aspect-ratio: 1;
-  border: 1px solid rgba(255, 90, 31, 0.5);
+  border: 1px solid rgba(223, 177, 64, 0.5);
   content: "";
   transform: rotate(45deg);
 }
@@ -269,7 +263,7 @@ svg {
   left: 3.5vw;
   display: flex;
   justify-content: space-between;
-  color: rgba(241, 235, 221, 0.45);
+  color: rgba(255, 255, 255, 0.45);
   font-size: 0.58rem;
   font-weight: 700;
   letter-spacing: 0.17em;
@@ -286,7 +280,7 @@ svg {
   align-items: center;
   gap: 0.65rem;
   margin-bottom: clamp(1.4rem, 2.3vh, 2rem);
-  color: rgba(241, 235, 221, 0.68);
+  color: rgba(255, 255, 255, 0.68);
   font-size: 0.64rem;
   font-weight: 700;
   letter-spacing: 0.19em;
@@ -298,7 +292,7 @@ svg {
   height: 7px;
   border-radius: 50%;
   background: var(--lime);
-  box-shadow: 0 0 0 5px rgba(201, 243, 107, 0.1);
+  box-shadow: 0 0 0 5px rgba(223, 177, 64, 0.1);
 }
 
 .hero-title {
@@ -328,7 +322,7 @@ svg {
   position: relative;
   left: 8.8vw;
   color: transparent;
-  -webkit-text-stroke: 1.5px rgba(241, 235, 221, 0.86);
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.86);
 }
 
 .hero-support {
@@ -343,7 +337,7 @@ svg {
 .hero-support p {
   max-width: 520px;
   margin: 0;
-  color: rgba(241, 235, 221, 0.68);
+  color: rgba(255, 255, 255, 0.68);
   font-size: clamp(0.85rem, 1vw, 1rem);
   line-height: 1.72;
 }
@@ -369,7 +363,7 @@ svg {
 }
 
 .btn-outline {
-  color: white;
+  color: var(--white);
 }
 
 .btn-outline:hover {
@@ -400,9 +394,9 @@ svg {
 .hero-map-shell {
   height: 100%;
   overflow: hidden;
-  border: 1px solid rgba(241, 235, 221, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   background: var(--ink-soft);
-  box-shadow: -28px 28px 0 rgba(255, 90, 31, 0.13);
+  box-shadow: -28px 28px 0 rgba(223, 177, 64, 0.13);
 }
 
 .route-network {
@@ -412,8 +406,8 @@ svg {
   min-height: 480px;
   overflow: hidden;
   background:
-    linear-gradient(90deg, transparent 49.8%, rgba(241, 235, 221, 0.05) 50%),
-    linear-gradient(transparent 49.8%, rgba(241, 235, 221, 0.05) 50%);
+    linear-gradient(90deg, transparent 49.8%, rgba(255, 255, 255, 0.05) 50%),
+    linear-gradient(transparent 49.8%, rgba(255, 255, 255, 0.05) 50%);
   background-size: 25% 25%;
 }
 
@@ -446,7 +440,7 @@ svg {
 
 .route-shadow {
   fill: none;
-  stroke: rgba(255, 90, 31, 0.18);
+  stroke: rgba(223, 177, 64, 0.18);
   stroke-linecap: square;
   stroke-width: 13;
 }
@@ -460,13 +454,13 @@ svg {
 
 .route-secondary {
   fill: none;
-  stroke: rgba(241, 235, 221, 0.44);
+  stroke: rgba(255, 255, 255, 0.44);
   stroke-dasharray: 7 8;
   stroke-width: 1.3;
 }
 
 .dot-ring {
-  fill: rgba(255, 90, 31, 0.13);
+  fill: rgba(223, 177, 64, 0.13);
   stroke: var(--orange);
   stroke-width: 1;
 }
@@ -495,8 +489,8 @@ svg {
   position: absolute;
   z-index: 4;
   display: grid;
-  border: 1px solid rgba(241, 235, 221, 0.24);
-  background: rgba(16, 18, 15, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(0, 0, 0, 0.92);
   color: var(--cream);
   backdrop-filter: blur(12px);
 }
@@ -518,7 +512,7 @@ svg {
 
 .dispatch-kicker,
 .dispatch-card--bottom span {
-  color: rgba(241, 235, 221, 0.5);
+  color: rgba(255, 255, 255, 0.5);
   font-size: 0.49rem;
   font-weight: 700;
   letter-spacing: 0.15em;
@@ -540,7 +534,7 @@ svg {
   height: 6px;
   border-radius: 50%;
   background: var(--lime);
-  box-shadow: 0 0 0 4px rgba(201, 243, 107, 0.1);
+  box-shadow: 0 0 0 4px rgba(223, 177, 64, 0.1);
 }
 
 .dispatch-card--bottom {
@@ -578,7 +572,7 @@ svg {
   display: flex;
   align-items: center;
   gap: 0.85rem;
-  color: rgba(241, 235, 221, 0.45);
+  color: rgba(255, 255, 255, 0.45);
   font-size: 0.52rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -590,7 +584,7 @@ svg {
   width: 72px;
   height: 1px;
   overflow: hidden;
-  background: rgba(241, 235, 221, 0.18);
+  background: rgba(255, 255, 255, 0.18);
 }
 
 .scroll-cue i::after {
@@ -618,7 +612,7 @@ svg {
   overflow: hidden;
   border-top: 1px solid var(--ink);
   border-bottom: 1px solid var(--ink);
-  background: var(--orange);
+  background: var(--gold-metallic);
   color: var(--ink);
 }
 
@@ -656,7 +650,7 @@ svg {
   justify-content: space-between;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--line-dark);
-  color: rgba(16, 18, 15, 0.56);
+  color: rgba(0, 0, 0, 0.56);
   font-size: 0.56rem;
   font-weight: 800;
   letter-spacing: 0.15em;
@@ -664,7 +658,7 @@ svg {
 
 .section-index--light {
   border-color: var(--line-light);
-  color: rgba(241, 235, 221, 0.5);
+  color: rgba(255, 255, 255, 0.5);
 }
 
 .manifesto {
@@ -678,7 +672,7 @@ svg {
   right: 5.5vw;
   width: 95px;
   height: 95px;
-  border: 1px solid rgba(16, 18, 15, 0.14);
+  border: 1px solid rgba(0, 0, 0, 0.14);
   content: "";
   transform: rotate(45deg);
 }
@@ -826,7 +820,7 @@ svg {
 }
 
 .promise-route article > span {
-  color: rgba(16, 18, 15, 0.48);
+  color: rgba(0, 0, 0, 0.48);
   font-size: 0.55rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -844,7 +838,7 @@ svg {
 .promise-route p {
   max-width: 300px;
   margin: 0;
-  color: rgba(16, 18, 15, 0.62);
+  color: rgba(0, 0, 0, 0.62);
   font-size: 0.79rem;
   line-height: 1.6;
 }
@@ -855,7 +849,7 @@ svg {
   background-image: linear-gradient(
     90deg,
     transparent calc(50% - 0.5px),
-    rgba(241, 235, 221, 0.05) 50%,
+    rgba(255, 255, 255, 0.05) 50%,
     transparent calc(50% + 0.5px)
   );
   color: var(--cream);
@@ -879,7 +873,7 @@ svg {
   grid-column: 2;
 }
 
-.orange-text {
+.gold-text {
   color: var(--orange);
 }
 
@@ -906,7 +900,7 @@ svg {
   content: "";
   transform: scaleX(0);
   transform-origin: right;
-  background: rgba(241, 235, 221, 0.045);
+  background: rgba(255, 255, 255, 0.045);
   transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -921,7 +915,7 @@ svg {
 }
 
 .service-number {
-  color: rgba(241, 235, 221, 0.42);
+  color: rgba(255, 255, 255, 0.42);
   font-size: 0.58rem;
   font-weight: 800;
   letter-spacing: 0.13em;
@@ -930,7 +924,7 @@ svg {
 .service-short {
   width: fit-content;
   padding: 0.35rem 0.45rem;
-  border: 1px solid rgba(241, 235, 221, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   color: var(--orange);
   font-size: 0.5rem;
   font-weight: 800;
@@ -949,13 +943,13 @@ svg {
 .service-row p {
   max-width: 465px;
   margin: 0;
-  color: rgba(241, 235, 221, 0.6);
+  color: rgba(255, 255, 255, 0.6);
   font-size: 0.78rem;
   line-height: 1.7;
 }
 
 .service-tag {
-  color: rgba(241, 235, 221, 0.45);
+  color: rgba(255, 255, 255, 0.45);
   font-size: 0.52rem;
   font-weight: 700;
   letter-spacing: 0.11em;
@@ -985,8 +979,8 @@ svg {
   right: 0;
   width: 19vw;
   height: 19vw;
-  border-left: 1px solid rgba(16, 18, 15, 0.08);
-  border-bottom: 1px solid rgba(16, 18, 15, 0.08);
+  border-left: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   content: "";
 }
 
@@ -1013,7 +1007,7 @@ svg {
 .process-head p {
   max-width: 420px;
   margin: 0 0 0.8rem;
-  color: rgba(16, 18, 15, 0.62);
+  color: rgba(0, 0, 0, 0.62);
   font-size: 0.9rem;
   line-height: 1.75;
 }
@@ -1029,7 +1023,7 @@ svg {
   position: relative;
   min-height: 500px;
   margin-left: 1rem;
-  border-left: 1px solid rgba(16, 18, 15, 0.2);
+  border-left: 1px solid rgba(0, 0, 0, 0.2);
 }
 
 .process-rail::before,
@@ -1067,7 +1061,7 @@ svg {
 .rail-destination {
   position: absolute;
   left: 1.4rem;
-  color: rgba(16, 18, 15, 0.52);
+  color: rgba(0, 0, 0, 0.52);
   font-size: 0.5rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -1116,7 +1110,7 @@ svg {
 .process-step p {
   max-width: 560px;
   margin: 0;
-  color: rgba(16, 18, 15, 0.58);
+  color: rgba(0, 0, 0, 0.58);
   font-size: 0.82rem;
   line-height: 1.7;
 }
@@ -1126,7 +1120,7 @@ svg {
   width: 18px;
   height: 18px;
   padding: 0.55rem;
-  border: 1px solid rgba(16, 18, 15, 0.25);
+  border: 1px solid rgba(0, 0, 0, 0.25);
   color: var(--orange);
   stroke-width: 1.5;
 }
@@ -1145,9 +1139,9 @@ svg {
   left: 2vw;
   width: 1.6rem;
   overflow: hidden;
-  border-right: 1px solid rgba(16, 18, 15, 0.22);
-  border-left: 1px solid rgba(16, 18, 15, 0.22);
-  color: rgba(16, 18, 15, 0.36);
+  border-right: 1px solid rgba(0, 0, 0, 0.22);
+  border-left: 1px solid rgba(0, 0, 0, 0.22);
+  color: rgba(0, 0, 0, 0.36);
   font-size: 0.48rem;
   font-weight: 800;
   letter-spacing: 0.1em;
@@ -1216,8 +1210,8 @@ svg {
   position: relative;
   background-color: var(--orange);
   background-image:
-    linear-gradient(rgba(16, 18, 15, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(16, 18, 15, 0.07) 1px, transparent 1px);
+    linear-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.07) 1px, transparent 1px);
   background-size: 72px 72px;
   color: var(--ink);
 }
@@ -1233,8 +1227,8 @@ svg {
 }
 
 .quote-section .section-index--light {
-  border-color: rgba(16, 18, 15, 0.24);
-  color: rgba(16, 18, 15, 0.58);
+  border-color: rgba(0, 0, 0, 0.24);
+  color: rgba(0, 0, 0, 0.58);
 }
 
 .quote-heading h2 {
@@ -1243,7 +1237,7 @@ svg {
   font-size: clamp(4.3rem, 8.4vw, 8.8rem);
 }
 
-.quote-heading .orange-text {
+.quote-heading .gold-text {
   color: var(--cream);
 }
 
@@ -1267,8 +1261,8 @@ svg {
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
   padding: 1.3rem;
-  border: 1px solid rgba(16, 18, 15, 0.28);
-  background: rgba(241, 235, 221, 0.18);
+  border: 1px solid rgba(0, 0, 0, 0.28);
+  background: rgba(255, 255, 255, 0.18);
 }
 
 .route-ticket span {
@@ -1291,7 +1285,7 @@ svg {
 
 .route-ready i {
   background: var(--ink);
-  box-shadow: 0 0 0 4px rgba(16, 18, 15, 0.09);
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.09);
 }
 
 .quote-form {
@@ -1299,7 +1293,7 @@ svg {
   gap: 1.8rem;
   padding: clamp(2rem, 4vw, 4rem);
   background: var(--cream);
-  box-shadow: 18px 18px 0 rgba(16, 18, 15, 0.18);
+  box-shadow: 18px 18px 0 rgba(0, 0, 0, 0.18);
 }
 
 .quote-form label {
@@ -1308,7 +1302,7 @@ svg {
 }
 
 .quote-form label > span {
-  color: rgba(16, 18, 15, 0.64);
+  color: rgba(0, 0, 0, 0.64);
   font-size: 0.53rem;
   font-weight: 800;
   letter-spacing: 0.1em;
@@ -1330,7 +1324,7 @@ svg {
 
 .form-submit-row > span {
   max-width: 215px;
-  color: rgba(16, 18, 15, 0.48);
+  color: rgba(0, 0, 0, 0.48);
   font-size: 0.58rem;
   font-weight: 700;
   line-height: 1.45;
@@ -1341,8 +1335,8 @@ svg {
   align-items: center;
   gap: 0.8rem;
   overflow: hidden;
-  border-top: 1px solid rgba(16, 18, 15, 0.2);
-  color: rgba(16, 18, 15, 0.75);
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  color: rgba(0, 0, 0, 0.75);
   font-size: 0.72rem;
   line-height: 1.55;
 }
@@ -1364,6 +1358,11 @@ svg {
   color: var(--cream);
 }
 
+.site-footer .brand-logo {
+  width: clamp(210px, 20vw, 300px);
+  max-height: none;
+}
+
 .footer-top {
   display: flex;
   align-items: flex-start;
@@ -1375,8 +1374,8 @@ svg {
   align-items: center;
   gap: 0.7rem;
   padding-bottom: 0.5rem;
-  border-bottom: 1px solid rgba(241, 235, 221, 0.35);
-  color: rgba(241, 235, 221, 0.67);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.67);
   font-size: 0.58rem;
   font-weight: 800;
   letter-spacing: 0.11em;
@@ -1405,7 +1404,7 @@ svg {
   letter-spacing: -0.045em;
   line-height: 0.64;
   text-align: center;
-  -webkit-text-stroke: 1px rgba(241, 235, 221, 0.38);
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.38);
 }
 
 .footer-bottom {
@@ -1414,7 +1413,7 @@ svg {
   gap: 1rem;
   padding-top: 1.2rem;
   border-top: 1px solid var(--line-light);
-  color: rgba(241, 235, 221, 0.45);
+  color: rgba(255, 255, 255, 0.45);
   font-size: 0.51rem;
   font-weight: 700;
   letter-spacing: 0.13em;
@@ -1444,7 +1443,7 @@ svg {
     width: 42px;
     height: 42px;
     place-items: center;
-    border: 1px solid rgba(241, 235, 221, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.28);
     background: transparent;
   }
 
@@ -1459,8 +1458,8 @@ svg {
     right: 0;
     display: grid;
     width: min(420px, 100vw);
-    border-bottom: 1px solid rgba(241, 235, 221, 0.2);
-    border-left: 1px solid rgba(241, 235, 221, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
     background: var(--ink);
     box-shadow: -20px 30px 60px rgba(0, 0, 0, 0.3);
   }
@@ -1470,7 +1469,7 @@ svg {
     grid-template-columns: 45px 1fr;
     align-items: center;
     padding: 1rem 1.2rem;
-    border-bottom: 1px solid rgba(241, 235, 221, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     font-family: "Barlow Condensed", sans-serif;
     font-size: 1.5rem;
     font-weight: 600;
@@ -1530,13 +1529,9 @@ svg {
     padding: 0 1rem;
   }
 
-  .brand-mark {
-    width: 38px;
-    height: 38px;
-  }
-
-  .brand-name {
-    font-size: 1.26rem;
+  .brand-logo {
+    width: 86px;
+    max-height: 56px;
   }
 
   .header-cta {
@@ -1618,7 +1613,7 @@ svg {
   }
 
   .hero-map-shell {
-    box-shadow: 10px 10px 0 rgba(255, 90, 31, 0.17);
+    box-shadow: 10px 10px 0 rgba(223, 177, 64, 0.17);
   }
 
   .scroll-cue {
@@ -1770,7 +1765,7 @@ svg {
 
   .quote-form {
     padding: 1.5rem;
-    box-shadow: 8px 8px 0 rgba(16, 18, 15, 0.18);
+    box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.18);
   }
 
   .footer-bottom {
@@ -1783,8 +1778,12 @@ svg {
 }
 
 @media (max-width: 520px) {
-  .brand-sub {
-    letter-spacing: 0.2em;
+  .brand-logo {
+    width: 82px;
+  }
+
+  .site-footer .brand-logo {
+    width: min(55vw, 180px);
   }
 
   .hero-title {
