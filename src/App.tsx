@@ -263,7 +263,7 @@ function App() {
 
         <nav className="desktop-nav" aria-label="Main navigation">
           <a href="#services">Services</a>
-          <a href="#why">Why Footprints</a>
+          <a href="#why">Why Joyners</a>
           <a href="#process">How it works</a>
           <a href="#carriers">Carriers</a>
         </nav>
@@ -300,7 +300,7 @@ function App() {
             >
               {[
                 ["Services", "#services"],
-                ["Why Footprints", "#why"],
+                ["Why Joyners", "#why"],
                 ["How it works", "#process"],
                 ["Carriers", "#carriers"],
                 ["Move a load", "#quote"],
@@ -325,7 +325,7 @@ function App() {
       <main id="main">
         <section className="hero" id="top">
           <div className="hero-registration" aria-hidden="true">
-            <span>FB / 001</span>
+            <span>JL / 001</span>
             <span>GENERAL FREIGHT BROKERAGE</span>
           </div>
 
@@ -354,7 +354,7 @@ function App() {
 
             <div className="hero-support">
               <p data-hero-support>
-                Footprints Brokerage LLC connects shippers with dependable
+                Joyners Logistics LLC connects shippers with dependable
                 carrier capacity and hands-on coordination—from pickup through
                 proof of delivery.
               </p>
@@ -399,7 +399,7 @@ function App() {
 
         <section className="manifesto section-pad" id="why">
           <div className="section-index" data-reveal>
-            <span>01 / WHY FOOTPRINTS</span>
+            <span>01 / WHY JOYNERS</span>
             <span>THE OPERATING PRINCIPLE</span>
           </div>
 
@@ -462,7 +462,7 @@ function App() {
             </div>
             <h2 data-reveal>
               Capacity for the load{" "}
-              <span className="orange-text">in front of you.</span>
+              <span className="gold-text">in front of you.</span>
             </h2>
           </div>
 
@@ -531,9 +531,9 @@ function App() {
           </div>
           <div className="carrier-content section-pad">
             <div className="carrier-icon" data-reveal aria-hidden="true">
-              <span>F</span>
+              <span>J</span>
               <ArrowRight />
-              <span>B</span>
+              <span>L</span>
             </div>
             <div>
               <span className="carrier-kicker" data-reveal>
@@ -551,7 +551,7 @@ function App() {
                 responsive communication, and repeat relationships.
               </p>
               <MagneticButton href="#quote" variant="ink">
-                Partner with Footprints
+                Partner with Joyners
               </MagneticButton>
             </div>
           </div>
@@ -565,7 +565,7 @@ function App() {
             </div>
             <h2 data-reveal>
               Where does your next load{" "}
-              <span className="orange-text">need to go?</span>
+              <span className="gold-text">need to go?</span>
             </h2>
           </div>
 
@@ -686,19 +686,19 @@ function App() {
 
       <footer className="site-footer">
         <div className="footer-top">
-          <Logo inverted />
+          <Logo />
           <a href="#top" className="back-top">
             Back to top
             <ArrowRight aria-hidden="true" />
           </a>
         </div>
         <div className="footer-wordmark" aria-hidden="true">
-          FOOTPRINTS
+          JOYNERS
         </div>
         <div className="footer-bottom">
           <span>GENERAL FREIGHT BROKERAGE</span>
           <span>EVERY MILE, ACCOUNTED FOR.</span>
-          <span>© {new Date().getFullYear()} FOOTPRINTS BROKERAGE LLC</span>
+          <span>© {new Date().getFullYear()} JOYNERS LOGISTICS LLC</span>
         </div>
       </footer>
     </div>
